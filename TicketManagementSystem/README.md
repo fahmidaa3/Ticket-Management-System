@@ -22,10 +22,3 @@ KOTHIN TICKET is a comprehensive desktop-based Ticket Management System built wi
 * **Framework:** .NET Framework / Windows Forms (WinForms)
 * **IDE:** Visual Studio
 * **Database:** Microsoft SQL Server
-
-## Installation & Setup
-
-### 1. Clone and Open the Project
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/Intisar359/TicketManagementSystem.git](https://github.com/Intisar359/TicketManagementSystem.git)
